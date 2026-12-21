@@ -1,8 +1,8 @@
 # DNS / ICMP Traffic Analysis
 
-A beginner-friendly network troubleshooting case study using `tcpdump` to investigate why clients could not access `www.yummyrecipesforme.com`.
+This is my beginner basic network troubleshooting case study using `tcpdump` to investigate why clients could not access `www.yummyrecipesforme.com`.
 
-## Project overview
+## Project overview 
 
 Multiple clients reported that they could not reach the website. During investigation, the network capture showed DNS requests being sent to a DNS server, followed by ICMP Destination Unreachable messages indicating that UDP port 53 could not be reached.
 
@@ -22,9 +22,9 @@ This project documents the troubleshooting process, the packet-level findings, a
 
 The capture showed a DNS query for `yummyrecipesforme.com` followed by ICMP Destination Unreachable messages reporting `udp port 53 unreachable`. The clients therefore could not successfully complete DNS resolution through the DNS server shown in the capture.
 
-The capture supports the conclusion that UDP port 53 was unreachable. It does **not**, by itself, prove why. A DNS service failure, server configuration issue, or network filtering could be investigated as possible causes.
+The capture supports the conclusion that UDP port 53 was unreachable. It does **not**, by itself, prove why. A DNS service failure, server configuration issue, or network filtering could be investigated as possible causes. This is what I discovered via Google and stating my own assumptions and what info I received back. 
 
-## Repository contents
+## Repository contents - For more info
 
 - `analysis/packet-analysis.md` — packet observations and technical interpretation.
 - `analysis/incident-report.md` — concise incident report.
@@ -33,13 +33,11 @@ The capture supports the conclusion that UDP port 53 was unreachable. It does **
 
 ## Evidence
 
-Add the screenshot supplied with your exercise to the `evidence/` folder and name it:
-
 `tcpdump-capture.png`
 
-Do not create or substitute a screenshot that does not show the actual exercise capture.
 
-## Skills demonstrated
+
+## Skills demonstrated - New skills I used/picked up during the log interpretation
 
 - Basic packet analysis
 - DNS and ICMP protocol recognition
@@ -55,4 +53,4 @@ Do not create or substitute a screenshot that does not show the actual exercise 
 
 ## Learning takeaway
 
-When troubleshooting connectivity, identify the stage that failed. In this case, the evidence points to DNS resolution failing before the browser could proceed with the normal connection to the website.
+When troubleshooting connectivity, identify the stage that failed. In this case, the evidence points to DNS resolution failing before the browser could proceed with the normal connection to the website. Hopefully my log reading skills and further identification of issues will improve!
