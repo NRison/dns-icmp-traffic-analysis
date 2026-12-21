@@ -34,6 +34,7 @@ The capture supports the conclusion that UDP port 53 was unreachable. It does **
 ## Evidence
 
 `tcpdump-capture.png`
+<img width="902" height="448" alt="tcpdump-capture" src="https://github.com/user-attachments/assets/95346703-5aad-4ae6-a984-9e3d812be633" />
 
 
 
